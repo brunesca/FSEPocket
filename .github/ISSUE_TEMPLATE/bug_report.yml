@@ -1,0 +1,28 @@
+name: Bug report
+description: Something doesn't work as it should
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: FSEPocket version
+      description: Setup page, bottom line (e.g. v0.18)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: aircraft
+    attributes:
+      label: Aircraft and airports
+      description: e.g. Asobo C172 G1000, KBFI → KPAE
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag log.txt from the "FSEPocket Data and Readme" folder here, or paste the relevant lines. It contains no passwords.
