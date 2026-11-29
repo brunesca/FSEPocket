@@ -2,6 +2,12 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.21.1
+
+- **Locked settings.** Your settings, aircraft settings and the fetch counter are stored in FSEPocket's own format too; an edited file is detected and reset. Existing settings are converted automatically and your login is kept.
+- **Receipt pictures.** Every flight receipt is also saved as a tiny picture in the `Receipts` folder (kept for 365 days).
+- **Tidier data folder.** All map data (airports, navaids, airspace, map tiles) now lives in its own `Map data` folder; existing files are moved there automatically.
+
 ## v0.21
 
 - **Locked databases.** Downloaded data (airports, runways, navaids, FSE airports, aircraft configs, airspace) is stored in FSEPocket's own `.fsp` format: not editable in Notepad or Excel, and an edited or damaged file is detected, deleted and downloaded again.
