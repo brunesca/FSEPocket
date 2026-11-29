@@ -69,7 +69,7 @@ never burns through FSE's request limit behind your back.
 
 | | |
 |---|---|
-| **⛽ Fuel cross-check** | Compares the fuel in your aircraft with what FSE has on record, before you take off. |
+| **⛽ Fuel & payload cross-check** | Compares the fuel and payload in your aircraft with what FSE has on record before you take off. Slightly off? A warning. Out of limits? You can't continue without a deliberate override. And a flight whose fuel didn't go down is cancelled at arrival. |
 | **🗺️ Built-in map** | Airports, VORs with compass roses, US Class B/C/D and restricted areas, FIR boundaries, live weather radar, day/night, job pins and routes, your flown track, FSE landing areas. |
 | **📋 Jobs before the flight** | With your FSE access key: your job list and rented aircraft, loaded when you ask. |
 | **🏷️ Alias without editing aircraft.cfg** | FSE doesn't recognise your aircraft or livery? Type the name FSE knows. Remembered per aircraft. |
