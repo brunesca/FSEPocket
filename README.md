@@ -69,11 +69,11 @@ never burns through FSE's request limit behind your back.
 
 | | |
 |---|---|
-| **⛽ Fuel & payload cross-check** | Compares the fuel and payload in your aircraft with what FSE has on record before you take off. Slightly off? A warning. Out of limits? You can't continue without a deliberate override. And a flight whose fuel didn't go down is cancelled at arrival. |
+| **⛽ Fuel & payload cross-check** | Compares the fuel and payload in your aircraft with what FSE has on record before you take off. Slightly off or out of limits? You get a warning. And a flight whose fuel didn't go down is cancelled at arrival. |
 | **🗺️ Built-in map** | Airports, VORs with compass roses, US Class B/C/D and restricted areas, FIR boundaries, live weather radar, day/night, job pins and routes, your flown track, FSE landing areas. |
 | **📋 Jobs before the flight** | With your FSE access key: your job list and rented aircraft, loaded when you ask. |
 | **🏷️ Alias without editing aircraft.cfg** | FSE doesn't recognise your aircraft or livery? Type the name FSE knows. Remembered per aircraft. |
-| **⚖️ Auto fuel & payload, per aircraft** | Great for simple aircraft. For PMDG, Fenix and other complex add-ons, load in their own EFB/MCDU and FSEPocket only reads and compares. Off by default. |
+| **⚖️ Auto fuel & payload, per aircraft** | Great for simple aircraft. For PMDG, Fenix and other complex add-ons, load in their own EFB/MCDU and FSEPocket only reads and compares. |
 | **⏱️ Auto start & auto end** | Never lose revenue to a flight you forgot to start or end. Landed and quit to the menu? Still logged. |
 | **🧾 Flight receipt** | Route, aircraft, UTC times, fuel in every unit, jobs, estimated pay and rental. |
 | **🔧 FSE rules & maintenance** | The rules it watches, plus a countdown to FSE's daily maintenance. |
