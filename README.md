@@ -67,6 +67,12 @@ airport and airspace lists, and updates. Delete the folder to forget everything.
 reject malicious content. Your FSE access key is only used when **you** press *Fetch*, so the app
 never burns through FSE's request limit behind your back.
 
+## 🗺️ The moving map
+
+Your jobs mapped out: pins on every destination, dashed routes from where you are, your aircraft and its track, plus airspace, VORs, live weather radar and airport info with live METAR.
+
+<p align="center"><img src="docs/screenshots/map-features.png" alt="The moving map: job pins and routes, your aircraft and track, airspace, VORs, weather radar, airport info"></p>
+
 ## ✈️ Why use it
 
 | | |
