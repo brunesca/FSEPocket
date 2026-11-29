@@ -1,71 +1,135 @@
-# FSEPocket 2000
-
-**An FSEconomy client for Microsoft Flight Simulator 2024 — dressed up as a 2003 Pocket PC.**
-
-It does the job of the official FSE clients (starts and ends your flights on FSE, reports your fuel,
-watches the FSE rules) and adds a pre-flight checklist, a moving map, your job list, a DOS console and
-a paper receipt when your flight is logged.
-
 <p align="center">
-  <img src="docs/screenshots/today.png" width="260" alt="Today page: pre-flight checklist">
-  <img src="docs/screenshots/map.png" width="260" alt="Moving map with airports, VORs and airspace">
-  <img src="docs/screenshots/console.png" width="260" alt="DOS-style console">
+  <img src="docs/screenshots/banner.png" alt="FSEPocket 2000 — an FSEconomy client for MSFS 2024, dressed up as a 2003 Pocket PC">
 </p>
 
-## Download
+<p align="center">
+  <a href="../../releases/latest"><b>⬇ Download FSEPocket.exe</b></a> &nbsp;·&nbsp;
+  <a href="#-automatic-updates">Automatic updates</a> &nbsp;·&nbsp;
+  <a href="#-security--privacy">Security</a> &nbsp;·&nbsp;
+  <a href="../../issues/new/choose">Report a bug</a>
+</p>
 
-**[⬇ Download the latest FSEPocket.exe](../../releases/latest)**
+**FSEPocket 2000** does the job of the official FSEconomy clients: it starts and ends your flights on
+FSE, reports your fuel and watches the FSE rules. On top of that it gives you a pre-flight checklist, a
+moving map, your job list, a DOS console and a paper receipt when your flight is logged. All of it
+runs on a Windows Mobile 2003 handheld that sits next to your sim.
 
-1. Put `FSEPocket.exe` in its own folder, for example `C:\FSEPocket\`.
-2. Start MSFS 2024, then FSEPocket. Nothing to install.
+<p align="center">
+  <img src="docs/screenshots/today.png" width="250" alt="Today: pre-flight checklist">
+  <img src="docs/screenshots/map.png" width="250" alt="Moving map">
+  <img src="docs/screenshots/jobs.png" width="250" alt="Jobs">
+</p>
+
+## 🚀 Getting started
+
+1. **[Download `FSEPocket.exe`](../../releases/latest)** and put it in its own folder, for example
+   `C:\FSEPocket\`. It also creates a folder next to itself on first start.
+2. Start **MSFS 2024**, then FSEPocket. Nothing to install.
 3. On the **Setup** page, log in with your FSE user name and password.
+4. Load into a flight where your FSE aircraft is rented and follow the checklist on **Today**.
+   Release the brake and roll: the flight starts by itself. Park after landing: it's logged by itself.
 
-The first time, Windows may say *"Windows protected your PC"* because the exe isn't code-signed yet:
-click **More info → Run anyway**.
-
-**It updates itself.** Every time FSEPocket starts, it checks for a new version and installs it in a
-few seconds. Your logins, access key and aircraft settings are kept. Updates are cryptographically
-signed: FSEPocket refuses any download that isn't signed by the author.
+> The first time, Windows may say *"Windows protected your PC"* because the exe isn't code-signed
+> yet. Click **More info → Run anyway**.
 
 Not tested with MSFS 2020.
 
-## Why use it
+## 🔄 Automatic updates
 
-- **Fuel cross-check.** Compares the fuel in your aircraft with what FSE has on record, before you
-  take off, not on the bill.
-- **Built-in map.** Airports, VORs with compass roses, US Class B/C/D and restricted areas, FIR
-  boundaries, live weather radar, day/night, your job pins and routes, the flown track and FSE's
-  landing areas.
-- **Your jobs before the flight.** With your FSE access key it loads your job list and rented aircraft,
-  only when you press the button (FSE limits personal keys).
-- **Alias without editing aircraft.cfg.** FSE doesn't recognise your aircraft or livery? Type the name
-  FSE knows. Applies immediately, remembered per aircraft.
-- **Auto fuel and payload, per aircraft — or not.** Fine for simple aircraft; for PMDG, Fenix and other
-  complex add-ons, load in their own EFB/MCDU and FSEPocket only reads and compares. Off by default.
-- **Auto start and auto end.** Never lose revenue to a flight you forgot to start or end. Landed and
-  went straight to the MSFS menu? Still logged.
-- **Flight receipt.** Route, aircraft, UTC times, fuel in every unit, jobs, estimated pay and rental.
-- **FSE rules and maintenance.** The rules it watches, and a countdown to FSE's daily maintenance.
+**FSEPocket keeps itself up to date.** Every time you start it, it checks for a new version. If there
+is one, it downloads it, installs it and restarts. That takes a few seconds, and you never download
+anything by hand again.
+
+- It only checks **when it starts**, never in the middle of a flight.
+- Your **logins, access key and aircraft settings are kept** across updates.
+- Offline, or GitHub not answering? It just starts the version you have.
+
+## 🔒 Security & privacy
+
+**Updates are signed.** Every release is signed with the author's private key (ECDSA P-256). That key
+lives offline on the author's PC, not on GitHub. Before installing anything, FSEPocket checks the
+download against the public key built into the app. A file that doesn't match is refused and deleted,
+and the current version keeps running. Someone who broke into this GitHub page still could not push a
+fake update to your PC.
+
+**Your FSE password and access key are encrypted** with Windows' own data protection (DPAPI), tied to
+your Windows user account. The saved file is useless on another PC or another Windows user. They are
+only ever sent to **fseconomy.net, over HTTPS**.
+
+**Your data stays on your PC.** Everything FSEPocket keeps (settings, aircraft profiles, log, map
+cache) is in the `FSEPocket Data and Readme` folder next to the exe. There are no accounts, no
+analytics and no tracking. Apart from FSE, it only downloads public data: map tiles, weather, radar,
+airport and airspace lists, and updates. Delete the folder to forget everything.
+
+**It's careful with what comes back, too.** Replies from servers are read with hardened parsers that
+reject malicious content. Your FSE access key is only used when **you** press *Fetch*, so the app
+never burns through FSE's request limit behind your back.
+
+## ✈️ Why use it
+
+| | |
+|---|---|
+| **⛽ Fuel cross-check** | Compares the fuel in your aircraft with what FSE has on record, before you take off. |
+| **🗺️ Built-in map** | Airports, VORs with compass roses, US Class B/C/D and restricted areas, FIR boundaries, live weather radar, day/night, job pins and routes, your flown track, FSE landing areas. |
+| **📋 Jobs before the flight** | With your FSE access key: your job list and rented aircraft, loaded when you ask. |
+| **🏷️ Alias without editing aircraft.cfg** | FSE doesn't recognise your aircraft or livery? Type the name FSE knows. Remembered per aircraft. |
+| **⚖️ Auto fuel & payload, per aircraft** | Great for simple aircraft. For PMDG, Fenix and other complex add-ons, load in their own EFB/MCDU and FSEPocket only reads and compares. Off by default. |
+| **⏱️ Auto start & auto end** | Never lose revenue to a flight you forgot to start or end. Landed and quit to the menu? Still logged. |
+| **🧾 Flight receipt** | Route, aircraft, UTC times, fuel in every unit, jobs, estimated pay and rental. |
+| **🔧 FSE rules & maintenance** | The rules it watches, plus a countdown to FSE's daily maintenance. |
 
 <p align="center">
-  <img src="docs/screenshots/receipt.png" width="230" alt="Flight receipt">
-  <img src="docs/screenshots/setup.png" width="260" alt="Setup page">
+  <img src="docs/screenshots/receipt.png" width="220" alt="Flight receipt">
+  <img src="docs/screenshots/plane.png" width="250" alt="Plane page: alias, auto fuel and payload">
+  <img src="docs/screenshots/setup.png" width="250" alt="Setup">
 </p>
 
-## Your data
+## 💾 The console
 
-Everything FSEPocket keeps is in the **`FSEPocket Data and Readme`** folder next to the exe: settings,
-aircraft profiles, the log and downloaded map data. Your FSE password and access key are stored
-encrypted for your Windows user and are only ever sent to fseconomy.net, over HTTPS. Delete the folder
-to forget everything.
+Tap **Console** and type. It has live weather, airport data, distances and unit conversions, the way a
+pilot would have wanted it in 1995. The full list is in `FSEPocket - console commands.txt` in the data
+folder, or type `HELP`.
 
-## Found a bug? Have an idea?
+<table>
+  <tr>
+    <td><img src="docs/screenshots/cmd-metar.png" width="380" alt="METAR and TAF"></td>
+    <td><img src="docs/screenshots/cmd-apt.png" width="380" alt="Airport info"></td>
+  </tr>
+  <tr>
+    <td align="center"><code>METAR KSEA</code> · <code>TAF KSEA</code></td>
+    <td align="center"><code>APT KBFI</code></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/cmd-dist.png" width="380" alt="Distance and bearing"></td>
+    <td><img src="docs/screenshots/cmd-conv.png" width="380" alt="Unit conversions"></td>
+  </tr>
+  <tr>
+    <td align="center"><code>DIST KSEA KPDX</code></td>
+    <td align="center"><code>CONV 50 gal kg</code> · <code>CONV 1013 hpa</code></td>
+  </tr>
+</table>
 
-**[Open an issue](../../issues/new/choose)**. For bugs, please attach `log.txt` from the
-`FSEPocket Data and Readme` folder (it contains no passwords).
+### 🥚 Easter eggs
+
+The console hides a few surprises. Three hints to get you started:
+
+<img align="right" src="docs/screenshots/cmd-joke.png" width="300" alt="COWSAY Fly safe!">
+
+- 🐄 Some cows have something to say. Give one a message.
+- ☕ Ask the console for a hot drink.
+- 🎮 Feeling lucky? Try the most famous cheat code from 1986.
+
+…and there are **many more** to discover.
+
+<br clear="right">
+
+## 🐞 Found a bug? Have an idea?
+
+**[Open an issue](../../issues/new/choose).** For bugs, please attach `log.txt` from the
+`FSEPocket Data and Readme` folder. It contains no passwords.
 
 ---
 
-FSEPocket 2000 is made by Tomás Mateus. It is an independent project, not affiliated with FSEconomy or
-Microsoft. Map data © OpenStreetMap contributors; radar © RainViewer; airport data from OurAirports and
-FSE-Planner; airspace from the FAA and VAT-Spy.
+<sub>Independent project, not affiliated with FSEconomy or Microsoft. Map data © OpenStreetMap
+contributors · radar © RainViewer · airport data from OurAirports and FSE-Planner · airspace from the
+FAA and VAT-Spy.</sub>
