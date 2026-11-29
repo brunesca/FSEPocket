@@ -1,0 +1,52 @@
+# FSEPocket 2000 — changelog
+
+The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
+
+## v0.21
+
+- **Locked databases.** Downloaded data (airports, runways, navaids, FSE airports, aircraft configs, airspace) is stored in FSEPocket's own `.fsp` format: not editable in Notepad or Excel, and an edited or damaged file is detected, deleted and downloaded again.
+- **Clean updates.** The first start of a new version rebuilds every generated file (databases, map cache, readme). Your logins, settings, aircraft settings and any flight waiting to be logged are kept.
+
+## v0.20.3
+
+- New app icon: a pixel-art iPAQ.
+- All input boxes (login, access key, plane title and alias) look the same.
+- Console: long lines wrap neatly under the explanation.
+
+## v0.20.2
+
+- **Saved flights are tamper-proofed.** A flight saved during an FSE outage carries a cryptographic seal and is sanity-checked before it is sent; an edited or impossible file is refused and can only be discarded.
+- The update window shows how much is downloaded, how much is left and the time remaining.
+
+## v0.20.1
+
+- **Never lose a flight to FSE maintenance or a dropped internet connection.** If FSE can't log your flight when you land, FSEPocket saves it and sends it again every minute until FSE is back (maintenance usually takes about 15 minutes). A banner over MSFS asks you to be patient.
+- You can close MSFS, or load another aircraft at another airport, while it waits.
+- Closing FSEPocket with a flight waiting asks first: *Retry now*, *Keep waiting* or *Close and discard*.
+- After a crash, the saved flight is picked up and sent on the next start.
+
+## v0.20
+
+- **Fuel & payload check:** fuel or payload loaded by hand is checked right before the flight starts. Slightly off: a warning that never holds anything up. Out of limits: the flight only starts after you *Override*. A banner over MSFS points you to FSEPocket and the app comes to the front; takeoff is the deadline.
+- **Back to the MSFS main menu:** the flight is cancelled, or ended and logged if you had landed and stopped. The ESC pause menu no longer affects your flight.
+- **FSE maintenance:** when FSE is unavailable, a note on Today explains it's probably the daily maintenance (about 15 minutes) and links to the Rules.
+- **Fetch from FSE** on Today, with a hint when the access key is missing. Fuel & payload gauges also on the Jobs page.
+- **Always on top:** small lock on the device, top right.
+- Fixed: after cancelling at the fuel/payload prompt, rolling again restarts the flight. *Cancel flight* is greyed out when no flight is running.
+
+## v0.19.1
+
+- Smaller aircraft symbol on the map.
+
+## v0.19
+
+- The banner over MSFS says how many jobs were loaded and how many were left behind when the flight starts, and how many were delivered when it ends.
+
+## v0.18
+
+- **Automatic updates.** FSEPocket updates itself when it starts; updates are signed and anything not signed by the author is refused. Logins, access key and aircraft settings are kept.
+- **Engine wear reported to FSE** like the official clients (cylinder-head temperature changes, rich mixture above 1,000 ft, piston engines only), plus day/night.
+- **Fuel and payload cross-check before takeoff**, and a flight whose fuel didn't go down since takeoff is cancelled at arrival.
+- Today gauges are live as soon as you fetch your jobs and rented aircraft.
+- GNS 430-style aircraft symbol on the map.
+- New name: FSEPocket. The data folder is "FSEPocket Data and Readme" (the old one is renamed automatically).

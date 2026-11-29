@@ -6,6 +6,7 @@
   <a href="../../releases/latest"><b>⬇ Download FSEPocket.exe</b></a> &nbsp;·&nbsp;
   <a href="#-automatic-updates">Automatic updates</a> &nbsp;·&nbsp;
   <a href="#-security--privacy">Security</a> &nbsp;·&nbsp;
+  <a href="CHANGELOG.md">Changelog</a> &nbsp;·&nbsp;
   <a href="../../issues/new/choose">Report a bug</a>
 </p>
 
@@ -67,12 +68,6 @@ airport and airspace lists, and updates. Delete the folder to forget everything.
 reject malicious content. Your FSE access key is only used when **you** press *Fetch*, so the app
 never burns through FSE's request limit behind your back.
 
-## 🗺️ The moving map
-
-Your jobs mapped out: pins on every destination, dashed routes from where you are, your aircraft and its track, plus airspace, VORs, live weather radar and airport info with live METAR.
-
-<p align="center"><img src="docs/screenshots/map-features.png" alt="The moving map: job pins and routes, your aircraft and track, airspace, VORs, weather radar, airport info"></p>
-
 ## ✈️ Why use it
 
 | | |
@@ -93,6 +88,12 @@ Your jobs mapped out: pins on every destination, dashed routes from where you ar
   <img src="docs/screenshots/plane.png" width="250" alt="Plane page: alias, auto fuel and payload">
   <img src="docs/screenshots/setup.png" width="250" alt="Setup">
 </p>
+
+## 🗺️ The moving map
+
+Your jobs mapped out: pins on every destination, dashed routes from where you are, your aircraft and its track, plus airspace, VORs, live weather radar and airport info with live METAR.
+
+<p align="center"><img src="docs/screenshots/map-features.png" alt="The moving map: job pins and routes, your aircraft and track, airspace, VORs, weather radar, airport info"></p>
 
 ## 💾 The console
 
