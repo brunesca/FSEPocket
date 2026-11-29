@@ -2,6 +2,11 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.21.2
+
+- **Choose how many receipt pictures to keep:** Setup → Receipts, a number from 0 to 100 (default 25; 0 keeps none). The oldest are removed first; there is no time limit any more.
+- *Open folder* link to see your saved receipts.
+
 ## v0.21.1
 
 - **Locked settings.** Your settings, aircraft settings and the fetch counter are stored in FSEPocket's own format too; an edited file is detected and reset. Existing settings are converted automatically and your login is kept.
