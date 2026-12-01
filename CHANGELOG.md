@@ -2,6 +2,10 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.22.8
+
+- Fixes to auto fuel and auto payload after switching aircraft in MSFS: nothing from the previous aircraft carries over, and loading waits until the new aircraft's tanks and seats have all been read.
+
 ## v0.22.7
 
 - **Fuel and payload watched until takeoff.** Change them after the warning cleared and the warning comes back.
