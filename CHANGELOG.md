@@ -2,6 +2,13 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.22.6
+
+- **Smarter fuel loading.** Auto fuel loads exactly the gallons FSE has on record, spread the way a pilot would: matching wing tanks first and evenly, centre tanks last. The FSS Boeing 727 gets equal fuel in all three tanks, like its own fuel page.
+- **Cleaner receipt pictures.** Saved receipts are sharp, with clean white paper and no dots.
+- **The busy ball spins more often:** while fetching, checking fuel and payload against FSE, or loading fuel.
+- Fixes to the fuel and payload checks right after the start, and to how fuel is reported to FSE on arrival.
+
 ## v0.22.5
 
 - **Fuel in every unit.** Under the fuel scale on the Today page: what's on board and what FSE has, in litres, kg and lb.
