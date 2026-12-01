@@ -2,6 +2,17 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.22
+
+- **New fuel & payload scales.** The Today page has a cleaner layout: the checklist, then two linear scales showing how far your fuel and payload are from FSE's figures (green within a few percent, amber, red beyond), then the flight. The Jobs page shows the same scales in a compact form.
+- **The fuel/payload warning updates live.** Fix the fuel or payload in the aircraft while the warning is open: it turns from red to amber (and lets the flight start), and closes itself once you're in the green.
+- **Fetch from FSE on the Today page.** After fetching, FSE's figures show even before MSFS is loaded. The first fetch explains FSE's data feed limits once.
+- **Fetched data survives a restart.** Reopen FSEPocket within 30 minutes and your jobs and rental are still there, without using another fetch.
+- **Start whenever you like.** *Start flight* works at any time no flight is running: parked, taxiing, or in the air overhead the airfield long after takeoff, like the official clients. Auto fuel and payload apply in the air too.
+- **A cancelled flight keeps its data.** Cancel to fix something and the rented aircraft, jobs, fuel and payload are still there for the next start.
+- **Smoother ownship** on the map, same Garmin look, with a centre dot.
+- Fixes related to flights left open on FSE (now explained, with an offer to cancel them, and turning off mid-flight cancels the flight first), job pay not showing during a flight, cargo names in other alphabets, and the flight buttons reacting to keys meant for the sim.
+
 ## v0.21.3.1
 
 - **Official-build check.** On start, FSEPocket checks itself against the signature published on GitHub. If the program file was changed by someone (for example repackaged with malware or a cheat), it warns you not to enter your FSE password and points you to the official download.

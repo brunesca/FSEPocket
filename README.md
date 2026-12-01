@@ -76,12 +76,12 @@ never burns through FSE's request limit behind your back.
 
 | | |
 |---|---|
-| **⛽ Fuel & payload cross-check** | Compares the fuel and payload in your aircraft with what FSE has on record before you take off. Slightly off or out of limits? You get a warning. And a flight whose fuel didn't go down is cancelled at arrival. |
+| **⛽ Fuel & payload cross-check** | Two scales show at a glance how far the fuel and payload in your aircraft are from FSE's figures: green, amber or red. Slightly off or out of limits before you take off? You get a warning that updates live while you fix it in the aircraft, and disappears once you're in the green. And a flight whose fuel didn't go down is cancelled at arrival. |
 | **🗺️ Built-in map** | Airports, VORs with compass roses, US Class B/C/D and restricted areas, FIR boundaries, live weather radar, day/night, job pins and routes, your flown track, FSE landing areas. |
-| **📋 Jobs before the flight** | With your FSE access key: your job list and rented aircraft, loaded when you ask. |
+| **📋 Jobs before the flight** | With your FSE access key: your job list, pay and rented aircraft, fetched only when you ask (from Today or Jobs). Reopen FSEPocket within 30 minutes and it's all still there. |
 | **🏷️ Alias without editing aircraft.cfg** | FSE doesn't recognise your aircraft or livery? Type the name FSE knows. Remembered per aircraft. |
 | **⚖️ Auto fuel & payload, per aircraft** | Great for simple aircraft. For PMDG, Fenix and other complex add-ons, load in their own EFB/MCDU and FSEPocket only reads and compares. |
-| **⏱️ Auto start & auto end** | Never lose revenue to a flight you forgot to start or end. Landed and quit to the menu? Still logged. |
+| **⏱️ Auto start & auto end** | Never lose revenue to a flight you forgot to start or end. Landed and quit to the menu? Still logged. Prefer to start by hand? *Start flight* works any time, even in the air overhead the airfield, like the official clients. |
 | **🧾 Flight receipt** | Route, aircraft, UTC times, fuel in every unit, jobs, estimated pay and rental. |
 | **🛡️ FSE maintenance or no internet? Your flight is safe** | Airborne: keep flying. Landed and FSE can't log the flight? FSEPocket saves it and sends it again every minute until FSE is back (maintenance usually takes about 15 minutes). You can close MSFS or load another aircraft meanwhile; the saved flight isn't affected. Closing FSEPocket asks first, with a *Retry now* button. Even after a crash, the flight is picked up on the next start. |
 | **📣 Banners right in MSFS** | No need to alt-tab: a banner appears over the sim when the flight starts (jobs loaded, jobs left behind), ends and is logged (jobs delivered), is cancelled or not started, isn't logged by FSE (retry), when your rental is running out, and when you start rolling without an FSE flight. With a sound, if you want. |
