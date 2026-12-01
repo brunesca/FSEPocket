@@ -4,10 +4,10 @@ The newest version is on the [Releases](../../releases) page. FSEPocket updates 
 
 ## v0.22.6
 
-- **Smarter fuel loading.** Auto fuel loads exactly the gallons FSE has on record, spread the way a pilot would: matching wing tanks first and evenly, centre tanks last. The FSS Boeing 727 gets equal fuel in all three tanks, like its own fuel page.
-- **Cleaner receipt pictures.** Saved receipts are sharp, with clean white paper and no dots.
-- **The busy ball spins more often:** while fetching, checking fuel and payload against FSE, or loading fuel.
-- Fixes to the fuel and payload checks right after the start, and to how fuel is reported to FSE on arrival.
+- Fixed FSS Boeing 727 auto fuel loading to be consistent with real fuel loading procedures, as per the add-on's own EFB.
+- **Better receipt pictures:** sharper, with file sizes around 10 KB.
+- Cosmetic changes: the spinning vintage Mac OS beach ball now shows up more often.
+- Fixes to the timings of fuel and payload checks right after the start.
 
 ## v0.22.5
 
