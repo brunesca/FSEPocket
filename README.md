@@ -46,6 +46,7 @@ is one, it downloads it, installs it and restarts. That takes a few seconds, and
 anything by hand again.
 
 - It only checks **when it starts**, never in the middle of a flight.
+- It downloads **only what changed**: usually well under 1 MB, checked against the signature like a full download.
 - Your **logins, access key and aircraft settings are kept** across updates.
 - Offline, or GitHub not answering? It just starts the version you have.
 
@@ -66,7 +67,7 @@ cache) is in the `FSEPocket Data and Readme` folder next to the exe. There are n
 analytics and no tracking. Apart from FSE, it only downloads public data: map tiles, weather, radar,
 airport and airspace lists, and updates. Delete the folder to forget everything.
 
-<sub>**Checks and balances:** a flight saved during an FSE outage is sealed (HMAC-SHA256, per-PC key encrypted for your Windows user) and sanity-checked before it is sent, so an edited file is refused. A flight whose fuel didn't go down is cancelled at arrival, slew is blocked, and engine wear is reported like the official clients.</sub>
+<sub>**Checks and balances:** a flight saved during an FSE outage is sealed (HMAC-SHA256, per-PC key encrypted for your Windows user) and sanity-checked before it is sent, so an edited file is refused. A flight whose fuel didn't go down is cancelled at arrival, refuelling in flight and MSFS's unlimited fuel are detected, slew is blocked, and engine wear is reported like the official clients.</sub>
 
 **It's careful with what comes back, too.** Replies from servers are read with hardened parsers that
 reject malicious content. Your FSE access key is only used when **you** press *Fetch*, so the app

@@ -2,6 +2,12 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.22.4
+
+- **Much smaller updates.** From the next version on, FSEPocket downloads only what changed (usually well under 1 MB instead of about 70 MB). The rebuilt program is checked against the release signature exactly like a full download; if anything doesn't match, it simply downloads the full version.
+- **Clearer fuel & payload prompts.** New, more consistent wording on the fuel and payload warnings, including when you may be overcharged for fuel on landing.
+- Fixes to fuel margins, rounding issues and other fuel checks.
+
 ## v0.22
 
 - **New fuel & payload scales.** The Today page has a cleaner layout: the checklist, then two linear scales showing how far your fuel and payload are from FSE's figures (green within a few percent, amber, red beyond), then the flight. The Jobs page shows the same scales in a compact form.
