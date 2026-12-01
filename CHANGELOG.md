@@ -2,6 +2,10 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.22.9
+
+- **Pay on the receipt without fetching again.** FSEPocket remembers the pay of every job it fetched in the last 7 days, and the receipt uses it when the flight's jobs are exactly the same.
+
 ## v0.22.8
 
 - Fixes to auto fuel and auto payload after switching aircraft in MSFS: nothing from the previous aircraft carries over, and loading waits until the new aircraft's tanks and seats have all been read.
