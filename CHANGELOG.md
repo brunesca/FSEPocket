@@ -2,6 +2,11 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.21.3.1
+
+- **Official-build check.** On start, FSEPocket checks itself against the signature published on GitHub. If the program file was changed by someone (for example repackaged with malware or a cheat), it warns you not to enter your FSE password and points you to the official download.
+- **Extra password safety.** Your FSE password and access key are now blanked out (***) in anything written to the log or an error report, as a safety net.
+
 ## v0.21.3
 
 - **Faster map with FIR boundaries on.** FIR and ARTCC lines are prepared once per zoom level instead of on every redraw, so panning stays smooth.
