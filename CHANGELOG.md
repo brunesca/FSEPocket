@@ -2,6 +2,14 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.22.5
+
+- **Fuel in every unit.** Under the fuel scale on the Today page: what's on board and what FSE has, in litres, kg and lb.
+- **The map finds your aircraft.** When MSFS loads you into a flight, the map centres on your aircraft and follows it.
+- **Sharper text** at in-between window sizes.
+- **Small updates from here on.** Updates after this one download only what changed.
+- Fixes to the fuel and payload check right after the start.
+
 ## v0.22.4
 
 - **Much smaller updates.** From the next version on, FSEPocket downloads only what changed (usually well under 1 MB instead of about 70 MB). The rebuilt program is checked against the release signature exactly like a full download; if anything doesn't match, it simply downloads the full version.
