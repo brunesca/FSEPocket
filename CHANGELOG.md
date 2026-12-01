@@ -2,6 +2,13 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.22.7
+
+- **Fuel and payload watched until takeoff.** Change them after the warning cleared and the warning comes back.
+- **Auto fuel or payload switched on after the start?** FSEPocket offers to load FSE's figures right away (on the ground only). The switches lock once you've taken off.
+- **"Tanks full" notice** when FSE has more fuel than your aircraft holds, with how much didn't fit.
+- Fixes: auto fuel no longer fills tank slots your aircraft doesn't have (such as extra centre tanks on an A321 without them), FSE data from your previous aircraft is cleared when you switch aircraft, and other fuel fixes.
+
 ## v0.22.6
 
 - Fixed FSS Boeing 727 auto fuel loading to be consistent with real fuel loading procedures, as per the add-on's own EFB.
