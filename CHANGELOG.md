@@ -2,6 +2,12 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.21.3
+
+- **Faster map with FIR boundaries on.** FIR and ARTCC lines are prepared once per zoom level instead of on every redraw, so panning stays smooth.
+- **Jobs page opens the right tab:** Loaded if you have jobs on board, otherwise Elsewhere, otherwise Not boarding.
+- **Easier to read job list:** larger text, more space between rows, and long cargo names wrap instead of being cut off.
+
 ## v0.21.2
 
 - **Choose how many receipt pictures to keep:** Setup → Receipts, a number from 0 to 100 (default 25; 0 keeps none). The oldest are removed first; there is no time limit any more.
