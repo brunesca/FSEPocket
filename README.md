@@ -2,6 +2,10 @@
   <img src="docs/screenshots/banner.png" alt="FSEPocket 2000 — an FSEconomy client for MSFS 2024, dressed up as a 2003 Pocket PC">
 </p>
 
+<h1 align="center">FSEPocket 2000</h1>
+<p align="center"><b>An FSEconomy client for Microsoft Flight Simulator 2024 (MSFS 2024), dressed up as a 2003 Pocket PC.</b><br>
+Free FSE flight tracker: auto start &amp; end, fuel and payload cross-check, moving map, jobs and rentals, automatic updates.</p>
+
 <p align="center">
   <a href="../../releases/latest"><b>⬇ Download FSEPocket.exe</b></a> &nbsp;·&nbsp;
   <a href="#-automatic-updates">Automatic updates</a> &nbsp;·&nbsp;
