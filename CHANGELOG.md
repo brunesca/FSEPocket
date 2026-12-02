@@ -2,6 +2,13 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.25
+
+- **FSE's own fuel figure explained.** When FSE logs a flight with its own fuel calculation instead of what you burned in MSFS, FSEPocket tells you both figures and why they differ.
+- **Speed check explained.** When FSE refuses a flight because the average speed was too high, FSEPocket says so and how to cancel it, instead of offering a Retry that can't work.
+- **Quieter after landing.** The receipt and after-landing notices no longer stay on top of MSFS or take the keyboard while you taxi.
+- The log now shows which simulator is connected (MSFS 2020 or 2024) and the highest sim rate used.
+
 ## v0.24
 
 - **Shorter keys.** Keys now look like `FSEP-XXXXXX-XXXXXX-XXXXXX-XXXXXX`. The key you already have keeps working.
