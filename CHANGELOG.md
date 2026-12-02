@@ -2,6 +2,13 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.24
+
+- **Shorter keys.** Keys now look like `FSEP-XXXXXX-XXXXXX-XXXXXX-XXXXXX`. The key you already have keeps working.
+- **Closed beta tab on Setup.** Shows your key and the FSE account it's linked to. *Deactivate this PC* removes the key from this PC; you enter it again on the next start.
+- **Official copy check for every version.** If FSEPocket's program file was changed by someone, it warns you when it starts.
+- Fixes to key activation.
+
 ## v0.23
 
 - **Pay on the receipt without fetching again.** FSEPocket remembers the pay of every job it fetched in the last 7 days, and the receipt uses it when the flight's jobs are exactly the same.

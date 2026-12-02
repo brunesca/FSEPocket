@@ -33,6 +33,9 @@ runs on a Windows Mobile 2003 handheld that sits next to your sim.
 4. Load into a flight where your FSE aircraft is rented and follow the checklist on **Today**.
    Release the brake and roll: the flight starts by itself. Park after landing: it's logged by itself.
 
+> **Only download FSEPocket from this page.** It never comes as a .zip, an installer or from another
+> website. If a copy has been changed by someone, FSEPocket warns you when it starts.
+
 > The first time, Windows may say *"Windows protected your PC"* because the exe isn't code-signed
 > yet. Click **More info → Run anyway**.
 
@@ -62,9 +65,14 @@ your Windows user account. The saved file is useless on another PC or another Wi
 only ever sent to **fseconomy.net, over HTTPS**.
 
 **Your data stays on your PC.** Everything FSEPocket keeps (settings, aircraft profiles, log, map
-cache) is in the `FSEPocket Data and Readme` folder next to the exe. There are no accounts, no
-analytics and no tracking. Apart from FSE, it only downloads public data: map tiles, weather, radar,
-airport and airspace lists, and updates. Delete the folder to forget everything.
+cache) is in the `FSEPocket Data and Readme` folder next to the exe. There are no analytics and no
+tracking. Apart from FSE, it only downloads public data: map tiles, weather, radar, airport and
+airspace lists, and updates. Delete the folder to forget everything.
+
+**During the closed beta**, activating sends your key and FSE user name to FSEPocket's activation
+service, so each key works for one FSE account only. That's all it keeps: the key, the user name and
+when it was activated. FSEPocket also checks there at start that your key is still valid. Want it
+deleted? Open an issue or contact the author.
 
 <sub>**Checks and balances:** a flight saved during an FSE outage is sealed (HMAC-SHA256, per-PC key encrypted for your Windows user) and sanity-checked before it is sent, so an edited file is refused. A flight whose fuel didn't go down is cancelled at arrival, refuelling in flight and MSFS's unlimited fuel are detected, slew is blocked, and engine wear is reported like the official clients.</sub>
 
