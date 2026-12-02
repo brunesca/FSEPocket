@@ -2,6 +2,11 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.26.1
+
+- **Map airspace everywhere.** All US airspace now downloads once (about 0.35 MB) and is kept, so it shows wherever you look on the map, even when the FAA's own service is busy. FSEPocket checks for newer airspace every 28 days.
+- Fixes to the update window.
+
 ## v0.26
 
 - **Send your log to the developer.** Setup → Closed beta has a *Send latest log.txt to dev* button, for when you've reported a bug and the developer asks for your log. Your FSE password and access key are never included.
