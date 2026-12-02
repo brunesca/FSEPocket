@@ -140,7 +140,7 @@ The console hides a few surprises. Three hints to get you started:
 
 ## 🔑 Closed beta
 
-FSEPocket is in a **closed beta**: it needs a serial key to run. **[Request a serial key here](../../issues/new?template=serial-request.yml)**: it's a short form, and your key is sent to you privately.
+FSEPocket is in a **closed beta**: it needs a serial key to run. **[Request a serial key here](../../issues/new?template=serial-request.yml)**.
 
 Your key unlocks FSEPocket right away. The first FSE account you log in with claims it; after that it works on any PC with that account, and you never enter it again, not even after updates.
 
