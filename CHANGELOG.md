@@ -2,6 +2,12 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.26
+
+- **Send your log to the developer.** Setup → Closed beta has a *Send latest log.txt to dev* button, for when you've reported a bug and the developer asks for your log. Your FSE password and access key are never included.
+- **Console history.** On the Console page, the up and down arrows bring back the commands you typed earlier.
+- Clearer wording on the Closed beta tab.
+
 ## v0.25
 
 - **FSE's own fuel figure explained.** When FSE logs a flight with its own fuel calculation instead of what you burned in MSFS, FSEPocket tells you both figures and why they differ.

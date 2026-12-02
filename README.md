@@ -74,6 +74,10 @@ service, so each key works for one FSE account only. That's all it keeps: the ke
 when it was activated. FSEPocket also checks there at start that your key is still valid. Want it
 deleted? Open an issue or contact the author.
 
+**Logs are only sent when you press** *Send latest log.txt to dev* (Setup → Closed beta) and confirm.
+The log goes to the developer with your FSEPocket serial key and FSE user name. Your FSE password and
+access key are never in it. Received logs are deleted after 90 days.
+
 <sub>**Checks and balances:** a flight saved during an FSE outage is sealed (HMAC-SHA256, per-PC key encrypted for your Windows user) and sanity-checked before it is sent, so an edited file is refused. A flight whose fuel didn't go down is cancelled at arrival, refuelling in flight and MSFS's unlimited fuel are detected, slew is blocked, and engine wear is reported like the official clients.</sub>
 
 **It's careful with what comes back, too.** Replies from servers are read with hardened parsers that
