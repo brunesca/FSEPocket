@@ -2,6 +2,16 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.27
+
+- **Landed back where you started?** FSEPocket asks before ending the flight: *End flight*, *Continue flight* or *Cancel*. *Continue flight* turns auto end off until you take off again (shown on Setup); end the flight with *End* on the Today page.
+- **Fuel check after starting in the air.** Start the flight in the air and the fuel is still compared with FSE, with the same warning as on the ground (payload isn't checked in the air).
+- **Reset auto fuel.** With auto fuel on, the fuel warning has a *Reset auto fuel* button that loads FSE's fuel into the aircraft again.
+- **Tighter fuel limits.** Much less extra fuel is allowed above FSE's figure, and the fuel and payload scales now show the exact green, amber and red ranges.
+- **Fuel removed in the air** now cancels the flight, just like refuelling.
+- **The warning comes back.** Overriding a payload warning no longer hides a later fuel problem: change the fuel after the start and the warning shows again. Payload-only overrides no longer need the tick box.
+- Fixes to the fuel/payload checks and clearer messages.
+
 ## v0.26.2
 
 - **Jobs page tidied after landing.** As soon as FSE logs your flight, the delivered jobs leave the Jobs page.
