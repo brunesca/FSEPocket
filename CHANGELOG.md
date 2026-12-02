@@ -2,6 +2,11 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.26.2
+
+- **Jobs page tidied after landing.** As soon as FSE logs your flight, the delivered jobs leave the Jobs page.
+- Fixes after landing.
+
 ## v0.26.1
 
 - **Map airspace everywhere.** All US airspace now downloads once (about 0.35 MB) and is kept, so it shows wherever you look on the map, even when the FAA's own service is busy. FSEPocket checks for newer airspace every 28 days.
