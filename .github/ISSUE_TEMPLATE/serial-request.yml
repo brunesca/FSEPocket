@@ -1,0 +1,48 @@
+name: Request a closed beta serial key
+description: FSEPocket is in closed beta — ask for a serial key here
+title: "Serial key request: "
+labels: [beta-request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for wanting to try FSEPocket! It's in a **closed beta**, so it needs a serial key to run.
+
+        ⚠️ **This page is public.** Don't post your email, password or anything private here.
+        Your serial key is sent to you **privately** (never in a public comment), at the contact you give below.
+        The key is linked to the first FSE account you log in with.
+  - type: input
+    id: fse_user
+    attributes:
+      label: FSE username
+      description: The FSEconomy account you'll fly with.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Where can I send your key privately?
+      description: For example your Discord username or your FSEconomy forum name. No email here, please.
+    validations:
+      required: true
+  - type: dropdown
+    id: sim
+    attributes:
+      label: Simulator
+      options:
+        - MSFS 2024
+        - MSFS 2020 (not tested)
+    validations:
+      required: true
+  - type: textarea
+    id: flying
+    attributes:
+      label: How do you fly FSE? (optional)
+      description: Aircraft you like, how often you fly, anything you'd like FSEPocket to do.
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Before you send
+      options:
+        - label: I understand this is a beta, and I'll report bugs here on GitHub with my log.txt.
+          required: true
