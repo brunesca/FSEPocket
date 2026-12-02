@@ -4,11 +4,6 @@ The newest version is on the [Releases](../../releases) page. FSEPocket updates 
 
 ## v0.23
 
-- **Closed beta.** FSEPocket now needs a serial key to run. **[Request one here](../../issues/new?template=serial-request.yml)**: it's sent to you privately.
-- Your key unlocks everything right away. The first FSE account you log in with claims it; it then works on any PC with that account, and you never enter it again, not even after updates. Another FSE account needs its own key.
-
-## v0.22.9
-
 - **Pay on the receipt without fetching again.** FSEPocket remembers the pay of every job it fetched in the last 7 days, and the receipt uses it when the flight's jobs are exactly the same.
 
 ## v0.22.8

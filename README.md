@@ -6,6 +6,10 @@
 Free FSE flight tracker: auto start &amp; end, fuel and payload cross-check, moving map, jobs and rentals, automatic updates.</p>
 
 <p align="center">
+  🔑 <b>Closed beta</b>: <a href="../../issues/new?template=serial-request.yml"><b>request a free activation key</b></a>, it takes a minute.
+</p>
+
+<p align="center">
   <a href="../../releases/latest"><b>⬇ Download FSEPocket.exe</b></a> &nbsp;·&nbsp;
   <a href="#-automatic-updates">Automatic updates</a> &nbsp;·&nbsp;
   <a href="#-security--privacy">Security</a> &nbsp;·&nbsp;
