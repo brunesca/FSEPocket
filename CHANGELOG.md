@@ -2,6 +2,28 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.28
+
+- **Fuel in the right unit for each aircraft.** Jet aircraft (Jet A) now show fuel in pounds, the way their EFB and FMS take it; avgas aircraft (100LL) show US gallons, the way light aircraft are fuelled. The fuel row shows the fuel type and unit ("Jet A, by lb" or "100LL, by USG"), with litres and kg alongside. Pounds and kg use the aircraft's own fuel weight, so they match its EFB/ECAM.
+- **Fuel types built in.** FSEPocket knows the fuel type of all 408 FSE aircraft models, airplanes and helicopters alike, with no data feed key needed. Jet helicopters use pounds too. An aircraft FSE doesn't list takes its fuel type from MSFS, else falls back to US gallons.
+- **New Setup → Fuel weights tab.** Explains why FSE's fixed fuel weight (5.92 lb / 2.69 kg per US gallon) and MSFS's real fuel weights differ, and lets you choose: *Auto* (recommended), or *Manual* with lb / kg or USG for jet and avgas aircraft. You can also set each aircraft type on its own, and it's remembered.
+- **After takeoff in your units.** "Took off with…" shows fuel in the aircraft's unit, and payload in kg and lb, with the difference in both.
+- **Big add-ons recognised.** FSEPocket recognises complex airliners and tells you to set fuel and payload through the aircraft's EFB/tablet: Fenix A320/A321 (with the number of ACTs fitted), the default A320neo, PMDG 737, 777 and DC-6, iFly 737 MAX, iniBuilds A300/A310/A320/A330/A340/A350/A380, L-1011 TriStar and Global Jet, FlightSimLabs, FlyByWire A32NX and A380X, FSS 727 and E-Jets, Just Flight Avro RJ / 146 and Fokker F28/F70/F100, Aerosoft A340-600 and CRJ, TFDi MD-11, Synaptic Simulations A220, Leonardo MD-82 Maddog, Captain Sim and the DC Designs Concorde. You can still turn auto fuel and auto payload on for them, though results may vary.
+- **Override: edit the tanks.** For a recognised aircraft the tank list is hidden; turn on *Override* to edit the tanks and fill order and use auto fuel. The Fenix and the default A320neo come with their real fill order ready.
+- **Auto fuel on, auto payload off by default.** New aircraft start with auto fuel on, except recognised aircraft with complex fuel systems. Auto payload starts off. Aircraft you've already set up keep your choice.
+- **Tank order "off".** Leave a tank empty: its fuel still counts towards the total.
+- **Extra centre tanks (ACTs).** The Fenix's ACTs are detected and filled last, and take the fuel that doesn't fit in the main tanks.
+- **Smarter auto payload for airliners.** Passengers fill cabin zones by rows (Fenix OA/OB/OC, default A320neo forward/middle/rear), cargo holds load rear first and bulk last, and galley, water, waste and ACT stations are never touched.
+- **Auto payload failed?** If the aircraft's own system keeps resetting the payload, FSEPocket tries again, then says so clearly (on the Fenix: open Mass & Balance on the tablet and press *Reset all* first).
+- **Clearer fuel/payload warning.** Fuel and payload scales in the window, every figure in lb, kg and litres or gallons, the load FSE expects ("3 passengers + 385 kg cargo, plus the pilot"), and a live "Reading the aircraft…" indicator.
+- **Map: ownship line shows track.** The line ahead of the aircraft now shows ground track instead of heading; the aircraft symbol still shows heading.
+- **Fetch from FSE.** The data feed limits message shows how many requests you've used in the last 6 hours, and has a *Cancel* button.
+- **Auto end without a parking brake signal.** Aircraft that never report their parking brake (such as the Fenix) now end the flight once stopped with all engines shut down.
+- **Reset auto fuel** now closes the warning while FSE's fuel loads; it only comes back, after 2 seconds, if the fuel is still off.
+- **Setup tabs reordered:** FSE rules, Settings, Fuel weights, Closed beta.
+- **About 6 MB smaller.** Unused Windows translation files are no longer bundled; names in any language still display.
+- Fixes to auto end, the start fuel after refuelling before takeoff, auto fuel, auto payload, the fuel/payload warning, the Console scrolling, the Plane page tank list and the Setup page links to its tabs.
+
 ## v0.27
 
 - **Landed back where you started?** FSEPocket asks before ending the flight: *End flight*, *Continue flight* or *Cancel*. *Continue flight* turns auto end off until you take off again (shown on Setup); end the flight with *End* on the Today page.

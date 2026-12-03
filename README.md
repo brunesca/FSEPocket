@@ -105,6 +105,44 @@ never burns through FSE's request limit behind your back.
   <img src="docs/screenshots/setup.png" width="250" alt="Setup">
 </p>
 
+## ⚖️ How auto fuel & auto payload work
+
+Both are set **per aircraft** on the Plane page. **Auto fuel is on by default**, except for recognised aircraft with complex fuel systems (PMDG, Fenix and other big add-ons), where it starts off. **Auto payload is off by default.** For complex add-ons, load fuel and payload in their own EFB or MCDU: FSEPocket then only reads what's on board and compares it with FSE.
+
+### Auto payload
+
+When the flight starts, FSE tells FSEPocket the payload for the jobs on board. FSEPocket reads the aircraft's payload stations from MSFS and spreads that weight the way a real load would sit:
+
+1. **Pilot seat** gets the pilot (77 kg, FSE's weight for a pilot or passenger).
+2. **Passengers** each get their own seat at 77 kg. The number of passengers comes from your FSE job list. Cabin seats fill first; co-pilot and crew seats are used only once the cabin is full.
+3. **Cargo** (mail, freight, anything in kg) goes into the cargo stations, shared equally between them.
+4. **More passengers than seats?** The extra weight is shared over the seats, up to **120 kg per seat**. Anything beyond that goes into the cargo stations.
+
+The total loaded always equals FSE's payload. If an aircraft has no cargo or baggage station and the load doesn't fit at 120 kg per seat, it's still loaded so the total matches FSE, and a short notice tells you to check the weights in the aircraft.
+
+**How stations are recognised:** MSFS gives FSEPocket each station's name and current weight, but not its maximum, so stations are sorted by name:
+
+| Station name contains | Used as |
+|---|---|
+| *Pilot* | the pilot seat |
+| *PAX*, *Seat*, *Passenger*, *Row*, *Cabin* | passenger seats |
+| *Co-pilot*, *Crew*, *Engineer*, *Observer* | crew seats (filled last) |
+| *Baggage*, *Cargo*, *Hold*, *Pod*, *Nose*, *Tail*, *Locker* | cargo |
+
+### Auto fuel
+
+When the flight starts, FSE sends the fuel on board its aircraft. FSEPocket puts that total into the MSFS tanks:
+
+- **Each MSFS tank is matched to one of FSE's tanks** (Center, Left/Right Main, Aux, Tips, External) by its name and size. If an aircraft names its tanks oddly, choose the FSE tank yourself on the Plane page, or mark small system tanks (fuel lines, sumps) as *unused*: those are never touched.
+- **Filled the way a pilot would:** left and right wing tanks first and always equally, then other pairs, then a centre tank, extra and external tanks last. Set your own fill order on the Plane page if an aircraft needs it.
+- **Tanks FSE's aircraft doesn't have** (for example extra centre tank slots that MSFS shows but the real aircraft isn't fitted with) are left empty.
+- **Aircraft that count unusable fuel** are corrected automatically, so the fuel on board matches FSE's figure.
+- With auto fuel on, the fuel warning has a **Reset auto fuel** button: if you changed the fuel in the aircraft before takeoff, it loads FSE's fuel again.
+
+### Checking it
+
+Either way, the Today page's fuel and payload scales show how close the aircraft is to FSE's figures, and you're warned before takeoff if something is off.
+
 ## 🗺️ The moving map
 
 Your jobs mapped out: pins on every destination, dashed routes from where you are, your aircraft and its track, plus airspace, VORs, live weather radar and airport info with live METAR.
