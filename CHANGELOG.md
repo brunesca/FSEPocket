@@ -2,6 +2,17 @@
 
 The newest version is on the [Releases](../../releases) page. FSEPocket updates itself when it starts.
 
+## v0.28.1
+
+- **Alias remembered per add-on.** Once FSE accepts an alias, every other livery and variant of that add-on uses it automatically. Aliases FSE rejects are never carried over.
+- **Fenix A319 recognised**, with the same tanks and fill order as the Fenix A320.
+- **Small aircraft seat passengers in the back first.** In 4-seaters, the rear seats fill before the front seat beside the pilot.
+- **New FSE rule explained.** Setup → FSE rules now explains that when your fuel burn is far below the model's rate, FSE charges its own figure (its gal/h × engine time) instead of the fuel you used.
+- **FSE rules page easier to read.** Larger text that fits the page without scrolling.
+- **Setup tabs reordered:** FSE rules, Fuel weights, Settings, Closed beta.
+- **FSE fuel in your aircraft's units.** The FSE fuel line on the Jobs page, the "Tanks full" notice and the flight receipt now give kg and lb at the aircraft's own fuel weight, so they match its EFB, with pounds first for jets.
+- Fixes to the Jobs page fuel line, the receipt and the "Tanks full" notice.
+
 ## v0.28
 
 - **Fuel in the right unit for each aircraft.** Jet aircraft (Jet A) now show fuel in pounds, the way their EFB and FMS take it; avgas aircraft (100LL) show US gallons, the way light aircraft are fuelled. The fuel row shows the fuel type and unit ("Jet A, by lb" or "100LL, by USG"), with litres and kg alongside. Pounds and kg use the aircraft's own fuel weight, so they match its EFB/ECAM.
